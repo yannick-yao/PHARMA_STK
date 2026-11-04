@@ -1,0 +1,12 @@
+fichier,colonne,description
+pharmastock_train_v2.csv,id,Identifiant unique de l'enregistrement.
+pharmastock_train_v2.csv,date,Date de consommation enregistrée.
+pharmastock_train_v2.csv,id_medicament,Identifiant du médicament enregistré.
+pharmastock_train_v2.csv,id_service,Identifiant du service hospitalier enregistré.
+pharmastock_train_v2.csv,target,Quantité de médicament consommée pour l'enregistrement.
+pharmastock_test_v2.csv,id,Identifiant unique de l'enregistrement.
+pharmastock_test_v2.csv,date,Date de consommation à prévoir.
+pharmastock_test_v2.csv,id_medicament,Identifiant du médicament enregistré.
+pharmastock_test_v2.csv,id_service,Identifiant du service hospitalier enregistré.
+pharmastock_hidden_labels_v2.csv,id,Identifiant unique de l'enregistrement.
+pharmastock_hidden_labels_v2.csv,target,Quantité réelle utilisée exclusivement pour l'évaluation serveur.
