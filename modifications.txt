@@ -1,0 +1,6 @@
+Indicateurs de consommation : 
+Consommation mensuelle/annuelle par médicament et par service
+Consommation mensuelle/annuelle par médicament
+Consommation mensuelle/annuelle par service
+Consommation annuelle par medicament
+
