@@ -1,0 +1,4 @@
+,taux de rupture (semaines couple),surstock moyen (unités/semaine),unités manquantes / semaine
+"Naïve (moyenne, sans marge)",0.7469,0.4659,3.1946
+Modèle structurel multiplicatif (continu) sans marge,0.4915,1.3153,1.5543
+Modèle structurel multiplicatif (continu) + stock de sécurité,0.0237,9.8426,0.1339

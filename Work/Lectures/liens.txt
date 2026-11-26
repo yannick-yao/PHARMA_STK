@@ -1,0 +1,3 @@
+https://fr.mathworks.com/discovery/time-series-analysis.html
+https://www.imo.universite-paris-saclay.fr/~yannig.goude/Materials/ProjetMLF/time_series.html
+https://www.ibm.com/fr-fr/think/topics/time-series-model
